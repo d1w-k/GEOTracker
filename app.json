@@ -1,0 +1,10 @@
+{
+  "name": "GeoTracks",
+  "displayName": "GeoTracks",
+  "android": {
+    "package": "com.geotracks"
+  },
+  "ios": {
+    "bundleIdentifier": "com.geotracks"
+  }
+}
